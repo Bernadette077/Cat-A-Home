@@ -1,7 +1,7 @@
 <div align="center">
   <h1>🐱 Cat-A-Home</h1>
   <h3>Stray Cat Adoption App (CAT304 Project)</h3>
-  <p><em>Streamlining stray cat adoption, community reporting, and AI-assisted cat verification.</em></p>
+  <p><em>Mobile Application for streamlining stray cat adoption, community reporting, and AI-assisted cat verification.</em></p>
   <p>
     <img src="https://img.shields.io/badge/Frontend-Android%20Studio%20%7C%20XML-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Frontend" />
     <img src="https://img.shields.io/badge/Logic-Java%20%7C%20Python%20(Jupyter)-007396?style=flat-square&logo=java&logoColor=white" alt="Logic" />
