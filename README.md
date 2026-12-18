@@ -7,9 +7,14 @@
     <img src="https://img.shields.io/badge/Logic-Java%20%7C%20Python%20(Jupyter)-007396?style=flat-square&logo=java&logoColor=white" alt="Logic" />
     <img src="https://img.shields.io/badge/Database-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Database" />
     <img src="https://img.shields.io/badge/AI%20Detection-TensorFlow%20Lite%20(MobileNetV2)-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="AI Detection" />
-    <img src="https://img.shields.io/badge/Maps-Google%20Maps%20API-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Maps" />
   </p>
 </div>
+
+---
+
+## 📖 Project Overview
+
+**Cat-A-Home** is a native Android application developed for **CAT304** to address the rising stray cat population in Penang in alignment with **UN SDG 15: Life on Land**. It connects cat lovers, potential adopters, and verified shelters on one platform where users can report stray sightings, browse and filter adoption listings, chat in-app, and join or bookmark community forum threads. Uploaded photos are verified on-device using **TensorFlow Lite (MobileNetV2)** to confirm a cat is present, while **Firebase** powers authentication, data, storage, and moderation.
 
 ---
 
@@ -24,19 +29,6 @@
 
 ---
 
-## 📖 Project Overview
-
-**Cat-A-Home** is a native Android mobile application developed for **CAT304** to address the rising stray cat population in Penang in alignment with **UN Sustainable Development Goal (SDG) 15: Life on Land**. It connects cat lovers, potential adopters, and verified NGOs/shelters on a single platform where users can report stray sightings with **Google Maps API** location pinning, browse and filter adoption listings, coordinate adoptions via in-app chat, and share advice or bookmark threads in the community forum. To keep listings accurate, uploaded stray cat photos are verified on-device using **TensorFlow Lite** with a fine-tuned **MobileNetV2** model to confirm a cat is present before posting, while **Firebase** (Authentication, Firestore, Realtime Database, and Storage) powers user accounts, data, and moderation.
-
----
-
-## 👥 User Roles
-
-- **User** (Individual Adopters / Reporters / Verified Shelters): Create profiles, report strays, browse and filter adoption listings, chat with posters, and participate in or bookmark forum discussions.
-- **Admin**: Oversee adoption activities, monitor app usage, manage users, and moderate flagged content.
-
----
-
 ## 🛠️ System Modules
 
 1. **User Profile Module**
@@ -46,8 +38,7 @@
 
 2. **Adoption Module**
    - Browse, search, and filter available stray cats by criteria such as age, gender, breed, and location, complete with photos, temperament, injury/illness status, and remarks.
-   - View pinned locations via integrated map view and initiate adoption requests.
-   - In-app chat log to coordinate meetups and track pending adoptions.
+   - Initiate adoption requests and use the in-app chat log to coordinate meetups and track pending adoptions.
 
 3. **Reporting Module**
    - Upload and scan clear photos of stray cats.
@@ -70,8 +61,9 @@
 
 The app follows a three-layer architecture (**Presentation**, **Business**, and **Data** layers):
 
-- **Frontend / Presentation Layer:** Android Studio and XML UI layouts for all five modules.
-- **Backend / Business Layer:** Java for app and module logic, with Python (Jupyter Notebook) used to develop the AI model.
-- **Database / Data Layer:** Firebase (Authentication, Firestore, Realtime Database, and Storage) for user profiles, reports, forum posts, adoption records, and admin moderation.
-- **Maps & Location:** Google Maps API and geolocation services for stray location pinning.
-- **AI Detection:** TensorFlow Lite with a fine-tuned MobileNetV2 model for on-device cat image verification.
+| Layer / Component | Technologies | Purpose |
+| :--- | :--- | :--- |
+| **Frontend / Presentation Layer** | Android Studio, XML | UI layouts for all five modules |
+| **Backend / Business Layer** | Java, Python (Jupyter Notebook) | App and module logic, plus AI model development |
+| **Database / Data Layer** | Firebase (Authentication, Firestore, Realtime Database, Storage) | User profiles, reports, forum posts, adoption records, and admin moderation |
+| **AI Detection** | TensorFlow Lite (MobileNetV2) | On-device cat image verification |
