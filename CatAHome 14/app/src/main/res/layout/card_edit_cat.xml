@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <!-- Header Section -->
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/coffee"
+        android:padding="20dp">
+
+
+        <ImageView
+            android:id="@+id/arrow_icon"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_alignParentStart="true"
+            android:src="@drawable/back_icon" />
+
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:text="Edit Cat Details"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+
+    <!-- Content Section -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/header"
+        android:padding="16dp">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+
+            <!-- Field: Posted By -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Posted By"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp" />
+
+
+            <TextView
+                android:id="@+id/postedBy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/display_text_background"
+                android:padding="12dp"
+                android:text="Username Placeholder"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+
+            <!-- Field: Timestamp Posted -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Timestamp Posted"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+
+            <TextView
+                android:id="@+id/timestampPosted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/display_text_background"
+                android:padding="12dp"
+                android:text="Timestamp Placeholder"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+
+            <!-- Field: Cat Name -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cat Name"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:paddingBottom="8dp" />
+
+
+            <EditText
+                android:id="@+id/editCatName"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:hint="Enter Cat Name"
+                android:padding="12dp"
+                android:textColor="@color/black" />
+
+
+            <!-- Field: Cat Age -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cat Age"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+
+            <EditText
+                android:id="@+id/editCatAge"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:hint="Enter Cat Age"
+                android:padding="12dp"
+                android:textColor="@color/black" />
+
+
+            <!-- Field: Cat Breed -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cat Breed"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+
+            <EditText
+                android:id="@+id/editCatBreed"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:hint="Enter Cat Breed"
+                android:padding="12dp"
+                android:textColor="@color/black" />
+
+
+            <!-- Field: Cat Description -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cat Description"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+
+            <EditText
+                android:id="@+id/editCatDescription"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:hint="Enter Cat Description"
+                android:padding="12dp"
+                android:textColor="@color/black" />
+
+
+            <!-- Field: Cat Gender -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cat Gender"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+
+            <Spinner
+                android:id="@+id/editCatGender"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:popupBackground="@drawable/spinner_dropdown_background"/>
+
+
+            <!-- Field: Cat Neutured -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Neutured"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+
+            <Spinner
+                android:id="@+id/editCatFerocious"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:popupBackground="@drawable/spinner_dropdown_background" />
+
+
+            <!-- Field: Cat Vaccinated -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Vaccinated"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+
+            <Spinner
+                android:id="@+id/editCatIllness"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:popupBackground="@drawable/spinner_dropdown_background"/>
+
+
+            <!-- Field: Cat Dewormed -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dewormed"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+
+            <Spinner
+                android:id="@+id/editCatInjuries"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:popupBackground="@drawable/spinner_dropdown_background"/>
+
+
+            <!-- Field: Cat Location -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Location"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+
+            <EditText
+                android:id="@+id/editCatLocation"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:hint="Enter Location"
+                android:padding="12dp"
+                android:textColor="@color/black" />
+
+
+            <!-- Field: Cat Image -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cat Image"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+
+            <!-- ImageView to display the selected profile image -->
+            <ImageView
+                android:id="@+id/editProfileImage"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginBottom="16dp"
+                android:src="@drawable/sample_cat"
+                android:contentDescription="Cat Image" />
+
+
+            <!-- Button to allow the user to select an image -->
+            <Button
+                android:id="@+id/uploadImageButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Upload Image"
+                android:textColor="@color/white"
+                android:layout_centerHorizontal="true"
+                android:layout_marginBottom="30dp"
+                android:backgroundTint="@color/latte" />
+
+
+            <!-- Save Button -->
+            <Button
+                android:id="@+id/saveButton"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="30dp"
+                android:backgroundTint="@color/coffee"
+                android:text="Save"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:cornerRadius="20dp" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>
+
+

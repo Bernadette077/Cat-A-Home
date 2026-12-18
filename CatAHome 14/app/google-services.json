@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "817853007764",
+    "project_id": "cat-a-home",
+    "storage_bucket": "cat-a-home.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:817853007764:android:b1fab6a56742bc3d653181",
+        "android_client_info": {
+          "package_name": "com.example.catahome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdQ2EwpEtgSZGlj0V1OgvuvmBfy4emsG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

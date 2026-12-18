@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:tools="http://schemas.android.com/tools"
+package="com.example.catahome">
+
+<uses-feature
+    android:name="android.hardware.camera"
+    android:required="false" />
+
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+
+<uses-permission
+    android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+    tools:ignore="ScopedStorage" />
+
+<application
+    android:allowBackup="true"
+    android:dataExtractionRules="@xml/data_extraction_rules"
+    android:fullBackupContent="@xml/backup_rules"
+    android:icon="@mipmap/ic_launcher"
+    android:label="@string/app_name"
+    android:roundIcon="@mipmap/ic_launcher_round"
+    android:supportsRtl="true"
+    android:theme="@style/Theme.Material3.Light"
+    tools:targetApi="31">
+    <activity
+        android:name=".FavouriteCard"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar"/>
+    <activity
+        android:name=".HelpCard"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar"/>
+    <activity
+        android:name=".ForumCard"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar"/>
+    <activity
+        android:name=".ProfilePage"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar"/>
+    <activity
+        android:name=".NormalUserPage"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar"/>
+    <activity
+        android:name=".BadgeCard"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar"/>
+    <activity
+        android:name=".EditProfileCard"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar"/>
+    <activity
+        android:name=".AdoptCard"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar"/>
+    <activity
+        android:name=".AdoptBookCatPost"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".AdoptBookStatus"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".AdoptChatBook"
+        android:exported="true"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+
+    <activity
+        android:name=".MapsActivity"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".AdoptPostPreview"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".AdoptPostDetail2"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".AdoptPostDetail"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".AdoptAddPhoto"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".AdoptChatNGO"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".AdoptCreatePost"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".CommentForum"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".Forum"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".AddPost"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".ChatLog"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+
+    <activity
+        android:name=".SearchChat"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".SplashPage"
+        android:exported="true"
+        android:theme="@style/Theme.Material3.Light.NoActionBar">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+    </activity>
+    <activity
+        android:name=".MainPage"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".Register"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".Login"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar" />
+    <activity
+        android:name=".BadgeReviewActivity"
+        android:exported="false"
+        android:theme="@style/Theme.Material3.Light.NoActionBar"/>
+
+    <service
+        android:name=".FCMNotificationService"
+        android:exported="false">
+        <intent-filter>
+            <action android:name="com.google.firebase.MESSAGING_EVENT" />
+        </intent-filter>
+    </service>
+
+    <meta-data
+        android:name="com.google.android.geo.API_KEY"
+        android:value="AIzaSyBnVhAp2Mgww-VYbLP2sOJGAbB0BmTWvZ8" />
+</application>
+
+</manifest>

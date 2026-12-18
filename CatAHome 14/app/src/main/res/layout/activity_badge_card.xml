@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BadgeCard">
+
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/coffee"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/arrow_icon"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_alignParentLeft="true"
+            android:layout_centerInParent="true"
+            android:src="@drawable/back_icon" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:text="Badge Application Form"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+    <!--Content Section-->
+    <ScrollView
+        android:layout_width ="match_parent"
+        android:layout_height ="wrap_content"
+        android:layout_below ="@id/header"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <!-- Field: Shelter Name -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Shelter Name"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+            <EditText
+                android:id="@+id/shelterName"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:drawableLeft="@drawable/home_icon"
+                android:drawablePadding="8dp"
+                android:drawableTint="@color/coffee"
+                android:hint="Shelter Name"
+                android:padding="15dp"
+                android:textColor="@color/coffee" />
+
+            <!-- Field: Person InCharged Name -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Person-In-Charge Name"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+            <EditText
+                android:id="@+id/picName"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:drawableLeft="@drawable/username_icon"
+                android:drawablePadding="8dp"
+                android:hint="PIC Name"
+                android:padding="15dp"
+                android:textColor="@color/coffee" />
+
+            <!-- Field: Email -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Email Address"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+            <EditText
+                android:id="@+id/email"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:drawableLeft="@drawable/email_icon"
+                android:drawablePadding="8dp"
+                android:hint="Email"
+                android:padding="15dp"
+                android:textColor="@color/black" />
+
+            <!-- Field: Contact No. -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Contact Number"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+            <EditText
+                android:id="@+id/contactNo"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:drawableLeft="@drawable/contact_icon"
+                android:drawablePadding="8dp"
+                android:hint="Contact No"
+                android:padding="15dp"
+                android:textColor="@color/black" />
+
+            <!-- Field: Website Link -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Website Url"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+            <EditText
+                android:id="@+id/website"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:drawableLeft="@drawable/website_icon"
+                android:drawablePadding="8dp"
+                android:hint="Website Url"
+                android:padding="15dp"
+                android:textColor="@color/black" />
+
+            <!-- Field: Location  -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Shelter Location"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+            <EditText
+                android:id="@+id/location"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:background="@drawable/input_text_background"
+                android:drawableLeft="@drawable/location_icon"
+                android:drawablePadding="8dp"
+                android:hint="Shelter Location"
+                android:padding="15dp"
+                android:textColor="@color/black" />
+
+            <Button
+                android:id="@+id/submitButton"
+                android:layout_width="120dp"
+                android:layout_height="55dp"
+                android:layout_marginTop="15dp"
+                android:backgroundTint="@color/coffee"
+                android:text="Submit"
+                android:textSize="18sp"
+                app:cornerRadius="20dp" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

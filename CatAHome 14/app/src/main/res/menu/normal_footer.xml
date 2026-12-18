@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item android:title="Adoption"
+        android:icon="@drawable/adopt_icon"
+        app:showAsAction="ifRoom"
+        android:id="@+id/menu_adoption"/>
+    <item android:title="Forum"
+        android:icon="@drawable/forum_icon"
+        android:id="@+id/menu_forum"/>
+    <item android:title="Notification"
+        android:icon="@drawable/noti_icon"
+        android:id="@+id/menu_notification"/>
+    <item android:title="Chat"
+        android:icon="@drawable/chat_icon"
+        android:id="@+id/menu_chat"/>
+</menu>

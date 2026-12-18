@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item android:title="Home"
+        android:icon="@drawable/home_icon"
+        android:id="@+id/menu_home"/>
+    <item android:title="Adoption"
+        android:icon="@drawable/adopt_icon"
+        app:showAsAction="ifRoom"
+        android:id="@+id/menu_adoption"/>
+    <item android:title="User"
+        android:icon="@drawable/profile_icon"
+        android:id="@+id/menu_user"/>
+    <item android:title="Review"
+        android:icon="@drawable/warning_icon"
+        android:id="@+id/menu_review"/>
+</menu>

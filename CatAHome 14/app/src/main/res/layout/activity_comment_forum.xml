@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CommentForum">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/coffee"
+            android:padding="20dp"
+            android:id="@+id/header_comment"
+            android:layout_alignParentTop="true">
+
+            <ImageView
+                android:id="@+id/back_chat_icon"
+                android:layout_width="23dp"
+                android:layout_height="23dp"
+                android:src="@drawable/back_icon"
+                android:layout_centerInParent="true"
+                android:layout_alignParentLeft="true"/>
+
+        </RelativeLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/header_comment"
+            android:layout_above="@id/comment_input_container"
+            android:id="@+id/nested_view"
+            android:layout_margin="5dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RelativeLayout
+                    android:id="@+id/post_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/edittext_roundcorner"
+                    android:outlineAmbientShadowColor="@color/coffee"
+                    android:padding="5dp">
+
+                    <de.hdodenhof.circleimageview.CircleImageView
+                        xmlns:app="http://schemas.android.com/apk/res-auto"
+                        android:id="@+id/user_icon_forum"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:maxWidth="40dp"
+                        android:maxHeight="40dp"
+                        android:layout_alignParentLeft="true"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="5dp"
+                        android:layout_marginBottom="5dp"
+                        app:civ_border_width="2dp"
+                        app:civ_border_color="@color/coffee" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/username_forum_container"
+                        android:layout_toRightOf="@+id/user_icon_forum">
+
+                        <TextView
+                            android:id="@+id/username_forum"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:layout_marginRight="5dp"
+                            android:maxWidth="250dp"
+                            android:text="User 123"
+                            android:textColor="@color/coffee"
+                            android:textSize="18sp" />
+
+                        <ImageView
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:id="@+id/badged_user"
+                            android:src="@drawable/badged_checkmark"
+                            app:tint="@color/red"
+                            android:layout_marginTop="8dp"
+                            android:layout_marginLeft="2dp"
+                            android:visibility="gone"/>
+                    </LinearLayout>
+
+
+                    <TextView
+                        android:id="@+id/date_posted"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/username_forum_container"
+                        android:layout_marginRight="5dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_toRightOf="@+id/user_icon_forum"
+                        android:maxWidth="250dp"
+                        android:text="date here"
+                        android:textColor="@color/coffee"
+                        android:textSize="10sp" />
+
+                    <RelativeLayout
+                        android:id="@+id/caption_container"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/date_posted"
+                        android:layout_margin="5dp">
+
+                        <TextView
+                            android:id="@+id/post_title"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentLeft="true"
+                            android:layout_marginBottom="3dp"
+                            android:autoLink="all"
+                            android:gravity="start"
+                            android:maxWidth="380dp"
+                            android:text="Title of post would be here"
+                            android:textColor="@color/coffee"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/caption_post"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/post_title"
+                            android:layout_alignParentLeft="true"
+                            android:autoLink="all"
+                            android:gravity="start"
+                            android:maxWidth="380dp"
+                            android:text="Lorem ipsum dolor sit amet, consect"
+                            android:textColor="@color/coffee"
+                            android:textSize="13sp" />
+
+                        <ImageView
+                            android:id="@+id/post_image"
+                            android:layout_width="match_parent"
+                            android:layout_height="200dp"
+                            android:layout_below="@+id/caption_post"
+                            android:layout_centerInParent="true"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginEnd="10dp"
+                            android:layout_marginBottom="10dp"
+                            android:background="@color/white"
+                            android:maxHeight="200dp" />
+                    </RelativeLayout>
+
+                    <ImageView
+                        android:id="@+id/bookmark_forum"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_below="@id/caption_container"
+                        android:layout_alignParentRight="true"
+                        android:layout_margin="5dp"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginBottom="15dp"
+                        android:src="@drawable/bookmark_icon"
+                        app:tint="@color/coffee" />
+
+                    <TextView
+                        android:id="@+id/fav_number"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/caption_container"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginRight="5dp"
+                        android:layout_toLeftOf="@id/fav_icon_outline"
+                        android:text="10"
+                        android:textColor="@color/coffee"
+                        android:textSize="13dp" />
+
+                    <ImageView
+                        android:id="@+id/fav_icon_outline"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_below="@+id/caption_container"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginRight="5dp"
+                        android:layout_toLeftOf="@+id/bookmark_forum"
+                        android:src="@drawable/fav_icon_outline"
+                        app:tint="@color/coffee" />
+                </RelativeLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerview_comment"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_below="@+id/post_container"
+                    android:layout_margin="5dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical" />
+            </RelativeLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/comment_input_container"
+            android:layout_marginBottom="5dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:layout_alignParentBottom="true">
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_roundcorner"
+                android:hint="Write comment here..."
+                android:padding="10dp"
+                android:elevation="4dp"
+                android:layout_marginLeft="10dp"
+                android:layout_toLeftOf="@+id/send_button"
+                android:id="@+id/comment_input"/>
+
+            <ImageButton
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/send_icon"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:layout_alignParentEnd="true"
+                app:tint="@color/coffee"
+                android:id="@+id/send_button"/>
+        </RelativeLayout>
+    </RelativeLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

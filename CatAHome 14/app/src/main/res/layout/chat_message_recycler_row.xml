@@ -1,0 +1,81 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/edittext_roundcorner"
+        android:backgroundTint="@color/latte"
+        android:layout_marginTop="5dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:padding="8dp"
+        android:id="@+id/left_chat_layout"
+        android:orientation="horizontal"
+        android:layout_marginBottom="5dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleType="fitXY"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:text="Hello, How are you?"
+            android:id="@+id/left_chat_textview"
+            android:maxWidth="300dp"
+            android:ellipsize="end"
+            android:singleLine="false" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/timestamp_left"
+            android:layout_below="@+id/left_chat_textview"
+            android:text="18/01/2020 11:00am"
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            android:layout_marginTop="10dp"
+            android:padding="2dp" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/edittext_roundcorner"
+        android:backgroundTint="@color/coffee"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="5dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:padding="8dp"
+        android:id="@+id/right_chat_layout"
+        android:orientation="horizontal"
+        android:layout_marginBottom="5dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleType="fitXY"
+            android:text="I am fine, thank you!"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:id="@+id/right_chat_textview"
+            android:maxWidth="300dp"
+            android:ellipsize="end"
+            android:singleLine="false" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/timestamp_right"
+            android:layout_below="@+id/right_chat_textview"
+            android:text="18/01/2020 11:00am"
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            android:layout_marginTop="10dp"
+            android:padding="2dp" />
+    </RelativeLayout>
+</RelativeLayout>

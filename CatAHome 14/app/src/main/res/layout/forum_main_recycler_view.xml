@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="5dp"
+    android:background="@drawable/edittext_roundcorner"
+    android:layout_margin="5dp"
+    android:backgroundTint="@color/latte">
+
+    <ImageView
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/forum_title_icon"
+        android:id="@+id/forum_title_icon"
+        android:layout_margin="5dp"
+        android:layout_centerVertical="true"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Title here"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="5dp"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_margin="10dp"
+        android:id="@+id/forum_title"
+        android:layout_toRightOf="@+id/forum_title_icon"/>
+
+</RelativeLayout>

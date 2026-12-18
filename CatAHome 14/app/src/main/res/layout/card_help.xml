@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HelpCard">
+
+<!--Header Section -->
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/coffee"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/arrow_icon"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_alignParentLeft="true"
+            android:layout_centerInParent="true"
+            android:src="@drawable/back_icon" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:text="Frequently Asked Question"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+    <!-- Content Section -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/header"
+        android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title: Interactive Forum-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Interactive Forum"
+            android:textAlignment="center"
+            android:textColor="@color/coffee"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+
+        <!-- Q1: Forum Cat-->
+        <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            card_view:cardBackgroundColor="@color/cream"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardElevation="4dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_roundcorner"
+                android:backgroundTint="@color/cream">
+
+                <TextView
+                    android:id="@+id/qus1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="30dp"
+                    android:padding="10dp"
+                    android:text="How can I communicate with other users or discuss adoption tips?"
+                    android:textColor="@color/coffee"
+                    android:textStyle="bold"
+                    />
+
+                <ImageView
+                    android:id="@+id/icon1"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="@color/white"
+                    android:src="@drawable/add_document"
+                    app:tint="@color/coffee" />
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!--A1: Forum Cat-->
+        <TextView
+            android:id="@+id/ans1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="We use an interactive forum where users can comment on posts, share their experiences, and discuss adoption tips.\n\nYou can participate in ongoing discussions or start a new topic to engage with other users."
+            android:textColor="@color/black"
+            android:visibility="gone" />
+
+
+        <!--Title: Reporting-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Reporting"
+            android:textAlignment="center"
+            android:textColor="@color/coffee"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"/>
+
+        <!--Q1: Report Cat-->
+        <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            card_view:cardBackgroundColor="@color/cream"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardElevation="4dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_roundcorner"
+                android:backgroundTint="@color/cream"
+                android:padding="10dp">
+
+                <TextView
+                    android:id="@+id/qus2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginEnd="30dp"
+                    android:text="How can I report a stray cat that needs help?"
+                    android:textColor="@color/coffee"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/icon2"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/add_icon" />
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!--A1: Report Cat-->
+        <TextView
+            android:id="@+id/ans2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="You can report a stray cat by using the 'Report a Stray' feature in the app. Provide details such as the cat's picture, location and condition."
+            android:textColor="@color/black"
+            android:visibility="gone" />
+
+        <!--Title: Adoption-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Adoption"
+            android:textAlignment="center"
+            android:textColor="@color/coffee"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"/>
+
+        <!--Q1: Adopt Cat-->
+        <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            card_view:cardBackgroundColor="@color/cream"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardElevation="4dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_roundcorner"
+                android:backgroundTint="@color/cream"
+                android:padding="10dp">
+
+                <TextView
+                    android:id="@+id/qus3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginEnd="30dp"
+                    android:text="How do I adopt a stray cat using the app?"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/icon3"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/add_icon" />
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!--A1: Adopt Cat-->
+        <TextView
+            android:id="@+id/ans3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="To adopt a stray cat, browse through the list of cats available for adoption. Check their details and select the one you're interested in. \n\nContact the current caretaker and arrange for the adoption process."
+            android:textColor="@color/black"
+            android:visibility="gone" />
+
+        <!--Q2: Fee adoption-->
+        <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            card_view:cardBackgroundColor="@color/cream"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardElevation="4dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_roundcorner"
+                android:backgroundTint="@color/cream"
+                android:padding="10dp">
+
+                <TextView
+                    android:id="@+id/qus4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginEnd="30dp"
+                    android:text="Is there a fee for adopting a cat?"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/icon4"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/add_icon" />
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!--A2: Fee adoption-->
+        <TextView
+            android:id="@+id/ans4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="No, there isn't a set fee for adopting a cat. However, the adopter may need to discuss any potential costs with the current caretaker, such as medical expenses or care costs."
+            android:textColor="@color/black"
+            android:visibility="gone" />
+
+        <!--Q3: Care for cats-->
+        <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            card_view:cardBackgroundColor="@color/cream"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardElevation="4dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_roundcorner"
+                android:backgroundTint="@color/cream"
+                android:padding="10dp">
+
+                <TextView
+                    android:id="@+id/qus5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginEnd="30dp"
+                    android:text="Who takes care of the cats before adoption?"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/icon5"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/add_icon" />
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!--A3: Care for cats-->
+        <TextView
+            android:id="@+id/ans5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="10dp"
+            android:padding="10dp"
+            android:text="The person who found the cat usually takes care of it. \n\nAlternatively, they can contact one of the Pet Shelter Organizations partnering with CatAHome to provide care until adoption."
+            android:textColor="@color/black"
+            android:visibility="gone" />
+
+        <!--Q4: Bookmark Cats-->
+        <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            card_view:cardBackgroundColor="@color/cream"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardElevation="4dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_roundcorner"
+                android:backgroundTint="@color/cream"
+                android:padding="10dp">
+
+                <TextView
+                    android:id="@+id/qus6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginEnd="30dp"
+                    android:text="Can I bookmarks cats I'm interested in adopting"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/icon6"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/add_icon" />
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!--A4: Bookmark Cats-->
+        <TextView
+            android:id="@+id/ans6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="Yes, you can bookmark cats you're interested in adopting by using the 'Bookmark' feature in the app. \n\nThis allows you to easily revisit their profiles and keep track of your favorite cats."
+            android:textColor="@color/black"
+            android:visibility="gone" />
+
+        <!--Q5: Adopt more cat-->
+        <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            card_view:cardBackgroundColor="@color/cream"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardElevation="4dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_roundcorner"
+                android:backgroundTint="@color/cream"
+                android:padding="10dp">
+
+                <TextView
+                    android:id="@+id/qus7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginEnd="30dp"
+                    android:text="Can I adopt more than one cat at a time?"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/icon7"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/add_icon" />
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!--A5: Adopt more cat-->
+        <TextView
+            android:id="@+id/ans7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="It is advisable to adopt one cat at a time to ensure you can provide adequate care and attention. "
+            android:textColor="@color/black"
+            android:visibility="gone" />
+
+        <!--Title: Other-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Others"
+            android:padding="10dp"
+            android:textAlignment="center"
+            android:textColor="@color/coffee"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"/>
+
+        <!--Q1: Inappropriate Post-->
+        <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            card_view:cardBackgroundColor="@color/cream"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardElevation="4dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_roundcorner"
+                android:backgroundTint="@color/cream"
+                android:padding="10dp">
+
+                <TextView
+                    android:id="@+id/qus8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginEnd="30dp"
+                    android:text="What can I do if I see an inappropriate post or comment?"
+                    android:textColor="@color/black"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/icon8"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/add_icon" />
+
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!--A1: Inappropriate Post-->
+        <TextView
+            android:id="@+id/ans8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="If you encounter an inappropriate post or comment, you can report it using the 'Report' option available in the app. \n\nThis will notify the moderators, who will review the content and take appropriate action."
+            android:textColor="@color/black"
+            android:visibility="gone" />
+
+
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

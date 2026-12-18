@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CustomSpinnerStyle">
+        <item name="android:dropDownSelector">@android:color/white</item> <!-- Background color of the dropdown -->
+        <item name="android:dropDownWidth">match_parent</item> <!-- Dropdown width -->
+        <item name="android:background">@android:color/white</item> <!-- Spinner's background color -->
+    </style>
+</resources>

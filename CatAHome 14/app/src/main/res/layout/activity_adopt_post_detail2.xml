@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".AdoptPostDetail2">
+
+    <LinearLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:background="@color/coffee"
+        android:elevation="4dp"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="Back Button"
+            android:src="@drawable/back_icon" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Report Cat"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Cat Condition"
+        android:textSize="18dp"
+        android:textStyle="bold"
+        android:textColor="@color/coffee"
+        android:gravity="center" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/adoptpost_roundedbg"
+        android:elevation="4dp"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Location: "
+            android:textColor="@color/latte"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_choose_location"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose Location"
+            android:backgroundTint="@color/latte"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:id="@+id/tv_selected_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Selected Address: None"
+            android:textColor="@color/latte"
+            android:textStyle="italic" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Is it neutured? "
+            android:textColor="@color/latte"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/cat_ferocious_yes"
+                android:layout_width="150dp"
+                android:layout_height="36dp"
+                android:backgroundTint="@color/peach"
+                android:gravity="center"
+                android:text="Yes"
+                android:textSize="12dp"
+                android:textColor="@color/coffee" />
+
+            <Button
+                android:id="@+id/cat_ferocious_no"
+                android:layout_width="150dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="12dp"
+                android:backgroundTint="@color/cream"
+                android:gravity="center"
+                android:text="No"
+                android:textSize="12dp"
+                android:textColor="@color/coffee" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Is it vaccinated? "
+            android:textColor="@color/latte"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/cat_injuries_yes"
+                android:layout_width="150dp"
+                android:layout_height="36dp"
+                android:backgroundTint="@color/peach"
+                android:gravity="center"
+                android:text="Yes"
+                android:textSize="12dp"
+                android:textColor="@color/coffee" />
+
+            <Button
+                android:id="@+id/cat_injuries_no"
+                android:layout_width="150dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="12dp"
+                android:backgroundTint="@color/cream"
+                android:gravity="center"
+                android:text="No"
+                android:textSize="12dp"
+                android:textColor="@color/coffee"
+                />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Is it dewormed? "
+            android:textColor="@color/latte"
+            android:textStyle="bold" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/cat_ill_yes"
+                android:layout_width="150dp"
+                android:layout_height="36dp"
+                android:backgroundTint="@color/peach"
+                android:gravity="center"
+                android:text="Yes"
+                android:textSize="12dp"
+                android:textColor="@color/coffee"
+                />
+
+            <Button
+                android:id="@+id/cat_ill_no"
+                android:layout_width="150dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="12dp"
+                android:backgroundTint="@color/cream"
+                android:gravity="center"
+                android:text="No"
+                android:textSize="12dp"
+                android:textColor="@color/coffee"
+                />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Description: "
+            android:textColor="@color/latte"
+            android:textStyle="bold"
+            />
+        <EditText
+            android:id="@+id/description"
+            android:padding="3dp"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="5dp"
+            android:gravity="top"
+            android:background="@drawable/latte_border"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="bottom"
+        android:gravity="center"
+        android:layout_marginTop="16dp">
+
+        <Button
+            android:id="@+id/btn_previous"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/latte"
+            android:text="Previous"
+            android:textStyle="bold"
+            android:textSize="18dp"
+            android:textColor="@color/white"
+            />
+
+        <Button
+            android:id="@+id/btn_next"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:backgroundTint="@color/coffee"
+            android:gravity="center"
+            android:text="Next"
+            android:textStyle="bold"
+            android:textSize="18dp"
+            android:textColor="@color/white"
+            />
+    </LinearLayout>
+</LinearLayout>

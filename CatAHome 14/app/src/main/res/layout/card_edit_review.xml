@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Header Section -->
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/coffee"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/arrow_icon"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_alignParentStart="true"
+            android:src="@drawable/back_icon" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:text="View Report Details"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <!-- Content Section -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/header"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <!-- ImageView to display the selected profile image -->
+            <ImageView
+                android:id="@+id/postImage"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginBottom="16dp"
+                android:src="@drawable/placeholder_image"
+                android:contentDescription="Cat Image" />
+
+            <!-- Field: Post Title -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Post Title"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/postTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/display_text_background"
+                android:padding="12dp"
+                android:text="Post Title Placeholder"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <!-- Field: Post Description -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Post Description"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:paddingTop="16dp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/postDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/display_text_background"
+                android:padding="12dp"
+                android:text="Post Description Placeholder"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <!-- Field: Posted By -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Posted By"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:paddingTop="16dp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/postedBy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/display_text_background"
+                android:padding="12dp"
+                android:text="Username Placeholder"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <!-- Field: Reason for Report -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Reason for Report"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:paddingTop="16dp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/reasonReport"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/display_text_background"
+                android:padding="12dp"
+                android:text="Username Placeholder"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <!-- Field: Reported By -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Reported By"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/reportedBy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/display_text_background"
+                android:padding="12dp"
+                android:text="Username Placeholder"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <!-- Field: Remove Post -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Remove Post?"
+                android:textColor="@color/coffee"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp" />
+
+            <Spinner
+                android:id="@+id/removePost"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/input_text_background"
+                android:popupBackground="@drawable/spinner_dropdown_background" />
+
+            <!-- Save Button -->
+            <Button
+                android:id="@+id/confirmButton"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="30dp"
+                android:backgroundTint="@color/coffee"
+                android:text="Confirm"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:cornerRadius="20dp" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/edittext_roundcorner"
+    android:layout_margin="10dp"
+    android:elevation="2dp">
+
+    <ImageView
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        android:id="@+id/profile_pic_view"
+        android:padding="5dp"
+        android:src="@drawable/profile_icon"
+        android:background="@color/coffee"
+        android:layout_marginStart="20dp"
+        android:layout_marginLeft="20dp"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+        android:layout_toRightOf="@id/profile_pic_view"
+        android:layout_centerVertical="true">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="280dp"
+            android:text="User Name"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:id="@+id/username_text" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="280dp"
+            android:text="example@example.com"
+            android:id="@+id/email_text"
+            android:layout_below="@id/username_text"/>
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:id="@+id/badged_user"
+            android:src="@drawable/badged_checkmark"
+            app:tint="@color/red"
+            android:layout_toRightOf="@id/username_text"
+            android:layout_marginLeft="5dp"
+            android:layout_marginTop="4dp"
+            android:visibility="gone"/>
+
+    </RelativeLayout>
+
+</RelativeLayout>

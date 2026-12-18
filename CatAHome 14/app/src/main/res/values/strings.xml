@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">CatAHome</string>
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="register">Register</string>
+    <string name="clickToLogin">Click To Login</string>
+    <string name="clickToReg">Click To Register</string>
+    <string name="logout">Log Out</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string-array name="filter_options">
+        <item>All</item>
+        <item>Most Liked</item>
+        <item>Newest</item>
+    </string-array>
+
+    <string name="favourite">Favourite</string>
+    <string name="comment">Comment</string>
+    <string name="bookmark">Bookmark</string>
+
+
+    <string name="username">Username</string>
+    <string name="Username">username</string>
+    <string name="confirmpassword">Confirm Password</string>
+    <string name="already_an_user_login">Already an user? Login</string>
+    <string name="register_button">Register</string>
+    <string name="login_text">Login</string>
+    <string name="email_hint">Email</string>
+    <string name="not_yet_registered_sign_up">Not yet registered? Sign Up</string>
+    <string name="forgot_password">Forgot Password</string>
+    <string name="login_button">Login</string>
+    <string name="password_hint">Password</string>
+    <string name="cancel">Cancel</string>
+    <string name="reset">Reset</string>
+    <string name="enter_your_email_address">Enter your email address</string>
+    <string name="forgotpwd_title">Forgot Password</string>
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="type_email_here">Type email here....</string>
+    <string name="normal_user">Normal User</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="edit_cat">Edit</string>
+    <string name="delete_cat">Delete</string>
+
+    <string-array name="gender_array">
+        <item>Female</item>
+        <item>Male</item>
+    </string-array>
+
+    <string-array name="yes_no_array">
+        <item>No</item>
+        <item>Yes</item>
+    </string-array>
+
+    <string-array name="roles_array">
+        <item>admin</item>
+        <item>user</item>
+        <item>badge</item>
+    </string-array>
+
+    <string-array name="sort_options">
+        <item>Sort by Name</item>
+        <item>Sort by Role</item>
+        <item>Sort by Email</item>
+    </string-array>
+
+</resources>

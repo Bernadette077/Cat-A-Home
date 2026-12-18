@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AdoptFrag">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginBottom="5dp"
+        android:id="@+id/search_container">
+
+        <EditText
+            android:id="@+id/search_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="5dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="5dp"
+            android:layout_marginBottom="5dp"
+            android:layout_toLeftOf="@+id/search_button"
+            android:background="@drawable/edittext_roundcorner"
+            android:elevation="4dp"
+            android:hint="Search..."
+            android:imeOptions="actionSearch"
+            android:padding="10dp" />
+
+        <ImageButton
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/search_icon"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="@color/coffee"
+            android:id="@+id/search_button"
+            android:layout_toLeftOf="@+id/filter_adopt"
+            android:layout_centerVertical="true"/>
+
+        <ImageView
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:src="@drawable/filter_icon"
+            android:id="@+id/filter_adopt"
+            android:layout_alignParentEnd="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="@color/coffee"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="5dp"/>
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/arrangement_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/search_container"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_marginBottom="15dp">
+        <Button
+            android:id="@+id/btn_newest"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Newest Posts"
+            android:backgroundTint="@color/peach"
+            android:textColor="@color/black"
+            android:layout_marginEnd="10dp"
+            />
+
+        <Button
+            android:id="@+id/btn_oldest"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:backgroundTint="@color/cream"
+            android:textColor="@color/black"
+            android:text="Oldest Posts"
+            android:layout_marginEnd="10dp"/>
+
+        <ImageView
+            android:id="@+id/btn_adoptStatus"
+            android:layout_width="50dp"
+            android:layout_height="35dp"
+            android:padding="5dp"
+            android:src="@drawable/adopt_icon"
+            android:background="@drawable/adoptpost_roundedbg"
+            android:backgroundTint="@color/coffee"
+            />
+    </LinearLayout>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/swipe_refresh_layout"
+        android:layout_below="@+id/arrangement_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:layout_marginBottom="5dp"
+            tools:listitem="@layout/activity_adopt_item_post"
+            android:clipToPadding="false"
+            android:scrollbars="vertical"
+            android:visibility="visible"
+            android:id="@+id/recyclerview_adopt_post"/>
+
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="10dp"
+        android:id="@+id/adopt_create_adoption"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/create_icon"
+        android:backgroundTint="@color/latte"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:paddingBottom="20dp"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/end_message"
+            android:layout_width="wrap_content"
+            android:layout_height="95dp"
+            android:padding="20dp"
+            android:layout_gravity="center"
+            android:text="You've reached the end of posts"
+            android:background="@drawable/adoptpost_roundedbg"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/button_back_to_top"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:backgroundTint="@color/latte"
+            android:layout_marginTop="-50dp"
+            android:textColor="@color/white"
+            android:text="Back to Top"
+            android:visibility="gone"/>
+    </LinearLayout>
+</RelativeLayout>
