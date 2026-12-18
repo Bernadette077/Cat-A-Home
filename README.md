@@ -1,36 +1,38 @@
 <div align="center">
   <h1>🐱 Cat-A-Home</h1>
-  <p><strong>CAT304: Stray Cat Adoption App</strong> </p>
+  <h3>Stray Cat Adoption App (CAT304 Project)</h3>
+  <p><em>Streamlining stray cat adoption, community reporting, and AI-assisted cat verification.</em></p>
   <p>
-    A dedicated mobile application designed to streamline and simplify stray cat adoption,
-    enable community reporting, and connect cat lovers and shelters to reduce stray cat populations.
+    <img src="https://img.shields.io/badge/Frontend-Android%20Studio%20%7C%20XML-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Frontend" />
+    <img src="https://img.shields.io/badge/Logic-Java%20%7C%20Python%20(Jupyter)-007396?style=flat-square&logo=java&logoColor=white" alt="Logic" />
+    <img src="https://img.shields.io/badge/Database-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Database" />
+    <img src="https://img.shields.io/badge/AI%20Detection-TensorFlow%20Lite%20(MobileNetV2)-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="AI Detection" />
+    <img src="https://img.shields.io/badge/Maps-Google%20Maps%20API-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Maps" />
   </p>
 </div>
 
 ---
 
-## 📌 Problem Statement
+## 👥 Group Members
 
-Despite ongoing rescue efforts (for example, 1,167 strays rescued by SPCA Penang in 2023), stray cats remain widespread across urban and rural areas. Cat-A-Home addresses four key challenges:
-
-1. **High Stray Cat Population**
-2. **Lack of Community Engagement**
-3. **Inadequate Reporting Systems**
-4. **Dispersed Information**
+| No. | Name |
+| :-: | :--- |
+| 1 | Raziqin Husna Binti Abdul Wahid |
+| 2 | Bernadette Lee Pei Chen |
+| 3 | Khoo Iu Wan |
+| 4 | Najihah Hanani Binti Ahmad Farid |
 
 ---
 
-## 🎯 Objectives
+## 📖 Project Overview
 
-- Enable cat-caring individuals to report and share stray cat details with potential adopters and nearby NGOs.
-- Provide a community platform for cat lovers to share adoption stories, experiences, and pet care tips.
-- Streamline the stray cat adoption process by centralizing detailed cat profiles and location information in one app.
+**Cat-A-Home** is a native Android mobile application developed for **CAT304** to address the rising stray cat population in Penang in alignment with **UN Sustainable Development Goal (SDG) 15: Life on Land**. It connects cat lovers, potential adopters, and verified NGOs/shelters on a single platform where users can report stray sightings with **Google Maps API** location pinning, browse and filter adoption listings, coordinate adoptions via in-app chat, and share advice or bookmark threads in the community forum. To keep listings accurate, uploaded stray cat photos are verified on-device using **TensorFlow Lite** with a fine-tuned **MobileNetV2** model to confirm a cat is present before posting, while **Firebase** (Authentication, Firestore, Realtime Database, and Storage) powers user accounts, data, and moderation.
 
 ---
 
 ## 👥 User Roles
 
-- **User** (Individual Adopters / Reporters / Shelters): Create profiles, report strays, browse and bookmark adoption listings, chat with posters, and participate in forums.
+- **User** (Individual Adopters / Reporters / Verified Shelters): Create profiles, report strays, browse and filter adoption listings, chat with posters, and participate in or bookmark forum discussions.
 - **Admin**: Oversee adoption activities, monitor app usage, manage users, and moderate flagged content.
 
 ---
@@ -38,39 +40,38 @@ Despite ongoing rescue efforts (for example, 1,167 strays rescued by SPCA Penang
 ## 🛠️ System Modules
 
 1. **User Profile Module**
-   - Authentication flows: Landing screen, Sign In, Sign Up, Forget Password, and Reset Password.
-   - Profile management: Edit profile, view personal forum posts, adoption listings, and bookmarks, plus shelter/verified profiles and settings (Account Settings, Help/FAQ, Contact Us & Feedback, Get a Badge).
+   - Authentication flows: Landing screen, Sign In, Sign Up, Forgot Password, and Reset Password.
+   - Profile management: Edit profile (photo, username, bio, password), view personal forum posts and reports, access bookmarked forum threads, and manage settings (sign out, delete account, apply for a shelter verification badge, Help/FAQ, and feedback).
    - Notifications for forum replies and adoption interactions.
 
 2. **Adoption Module**
-   - Browse and search available stray cats with photos, gender, type, breed, age, location found, temperament, injury/illness status, and remarks.
+   - Browse, search, and filter available stray cats by criteria such as age, gender, breed, and location, complete with photos, temperament, injury/illness status, and remarks.
    - View pinned locations via integrated map view and initiate adoption requests.
    - In-app chat log to coordinate meetups and track pending adoptions.
 
 3. **Reporting Module**
    - Upload and scan clear photos of stray cats.
-   - Choose handling option: put the cat up for adoption (create a post) or contact a nearby badged NGO/shelter.
+   - Automatically verify uploaded photos with AI cat detection to confirm a cat is present before allowing a post or report.
+   - Choose how to handle the cat, either by putting it up for adoption or contacting a nearby badged NGO or shelter.
    - Submit structured health, temperament, and location details before posting.
 
 4. **Interactive Forum Module**
-   - Browse categorized discussions (e.g., General, Cat Health & Nutrition, Cat Training & Behavior, Cat Rescue & Adoption).
-   - Create new posts with optional images, search/filter topics, and reply to community threads.
+   - Browse categorized discussions (e.g., Cat Health and Welfare, Cat Training and Behavior Tips, Cat Rescue and Adoption).
+   - Create new posts, filter/search threads (by topic, date, or bookmarked status), comment, bookmark useful threads, and report inappropriate posts.
 
 5. **Admin Management Module**
-   - View analytics dashboard (registered users, total cats registered, total cats rescued).
-   - Manage user accounts and roles (Admin, User, Banned).
-   - Review and moderate flagged/reported content with statuses (`Pending`, `In Progress`, `Taken Down`, `Rejected`).
+   - View analytics dashboard (registered users, total reported cats, total successfully adopted cats).
+   - Manage user accounts and roles (Admin, Badge, User) and remove harassing users.
+   - Review and moderate flagged/reported forum content with statuses (`Pending`, `In Progress`, `Taken Down`, `Rejected`).
 
 ---
 
-## 🏗️ System Architecture & Technology Used
+## 🏗️ System Architecture & Technologies Used
 
 The app follows a three-layer architecture (**Presentation**, **Business**, and **Data** layers):
 
-- **Frontend / Presentation Layer:** Expo (React Native) UI screens for all five modules.
-- **Backend / Business Layer:** Node.js, Java, and Python services handling module logic, image scanning, and workflows.
-- **Database / Data Layer:** Firebase repositories and models for user profiles, reports, forum posts, adoption records, and admin moderation.
-- **Maps & Location:** Google Maps API for geolocation services and stray location pinning.
-- **Cross-Cutting Concerns:** Security, configuration, and communication services.
-
----
+- **Frontend / Presentation Layer:** Android Studio and XML UI layouts for all five modules.
+- **Backend / Business Layer:** Java for app and module logic, with Python (Jupyter Notebook) used to develop the AI model.
+- **Database / Data Layer:** Firebase (Authentication, Firestore, Realtime Database, and Storage) for user profiles, reports, forum posts, adoption records, and admin moderation.
+- **Maps & Location:** Google Maps API and geolocation services for stray location pinning.
+- **AI Detection:** TensorFlow Lite with a fine-tuned MobileNetV2 model for on-device cat image verification.
